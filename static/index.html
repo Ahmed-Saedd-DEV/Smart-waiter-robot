@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Petite Table | Fine Dining</title>
+  <meta name="description" content="A premium modern restaurant offering seasonal flavors and an unforgettable fine dining experience." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav-wrap" id="navbar">
+    <nav class="navbar container">
+      <div class="brand">
+        <div class="brand-text">
+          <h1>La Petite Table</h1>
+        </div>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#specials">Specials</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="btn btn-accent" href="#order">Reservation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1920&q=80" alt="Restaurant ambiance" loading="lazy">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-text animate-up">
+        <h2 class="serif">A Taste of <br><em>Elegance</em></h2>
+        <p class="lead">Seasonal ingredients, masterfully crafted by our executive chefs in a sophisticated, intimate atmosphere.</p>
+        <div class="hero-ctas">
+          <a href="#menu" class="btn btn-accent">Discover Menu</a>
+          <a href="#about" class="btn btn-outline">Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about container">
+    <div class="about-grid">
+      <div class="about-image animate-up">
+        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=80"
+             alt="Chef plating a dish" loading="lazy">
+      </div>
+      <div class="about-content animate-up delay-1">
+        <h3 class="serif section-title">Our Story</h3>
+        <p>Founded on a passion for culinary excellence, <strong>La Petite Table</strong> brings together the finest local produce and innovative techniques. Our philosophy is simple: let the ingredients speak for themselves.</p>
+        <p>Every dish is a carefully orchestrated symphony of flavors designed to surprise and delight your palate.</p>
+        <ul class="features">
+          <li>Locally Sourced</li>
+          <li>Award-Winning Chefs</li>
+          <li>Sommelier Paired</li>
+          <li>Intimate Atmosphere</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="section menu">
+    <div class="container">
+      <header class="section-header animate-up">
+        <h3 class="serif section-title">Culinary Signatures</h3>
+        <p>Handpicked favorites from our seasonal tasting menu.</p>
+      </header>
+
+      <div class="menu-grid">
+        <article class="card animate-up">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?auto=format&fit=crop&w=600&q=80" alt="Seared Salmon" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h4 class="serif">Atlantic Salmon</h4>
+            <p>Pan-seared to perfection with lemon beurre blanc and wild asparagus.</p>
+            <div class="card-footer">
+              <span class="price">$34</span>
+              <div class="order-management">
+                <button class="btn btn-text btn-order-trigger" type="button">Order &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card animate-up delay-1">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80" alt="Truffle Pasta" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h4 class="serif">Black Truffle Tagliatelle</h4>
+            <p>House-made ribbon pasta, foraged mushrooms, and aged parmesan.</p>
+            <div class="card-footer">
+              <span class="price">$28</span>
+              <div class="order-management">
+                <button class="btn btn-text btn-order-trigger" type="button">Order &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card animate-up delay-2">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=600&q=80" alt="Herb Lamb" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h4 class="serif">Heritage Lamb Rack</h4>
+            <p>Rosemary-crusted lamb with pomme purée and a rich red wine jus.</p>
+            <div class="card-footer">
+              <span class="price">$42</span>
+              <div class="order-management">
+                <button class="btn btn-text btn-order-trigger" type="button">Order &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card animate-up delay-3">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Chocolate Tart" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h4 class="serif">Valrhona Dark Tart</h4>
+            <p>70% dark chocolate, smoked sea salt, and a vibrant raspberry coulis.</p>
+            <div class="card-footer">
+              <span class="price">$16</span>
+              <div class="order-management">
+                <button class="btn btn-text btn-order-trigger" type="button">Order &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="specials" class="section specials container">
+    <header class="section-header animate-up">
+      <h3 class="serif section-title">Exclusive Experiences</h3>
+      <p>Curated dining events and seasonal offers.</p>
+    </header>
+    <div class="special-grid">
+      <div class="special-card animate-up">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Brunch" loading="lazy">
+        <div class="special-overlay"></div>
+        <div class="badge">Weekend Exclusive</div>
+        <div class="special-body">
+          <h4 class="serif">The Grand Brunch</h4>
+          <p>Artisanal pastries, bottomless mimosas, and chef-curated morning boards.</p>
+          <a class="btn btn-accent" href="#order">Reserve Table</a>
+        </div>
+      </div>
+
+      <div class="special-card animate-up delay-1">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" alt="Tasting Menu" loading="lazy">
+        <div class="special-overlay"></div>
+        <div class="badge">Chef's Pick</div>
+        <div class="special-body">
+          <h4 class="serif">7-Course Tasting</h4>
+          <p>A journey through our seasonal menu, perfectly paired with vintage wines.</p>
+          <a class="btn btn-accent" href="#order">Book Experience</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section gallery container">
+    <header class="section-header animate-up">
+      <h3 class="serif section-title">Atmosphere</h3>
+      <p>A glimpse into our dining room and kitchen.</p>
+    </header>
+
+    <div class="gallery-masonry animate-up">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="Gallery 1" class="gallery-item" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=600&q=80" alt="Gallery 2" class="gallery-item" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=600&q=80" alt="Gallery 3" class="gallery-item" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Gallery 4" class="gallery-item" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Gallery 5" class="gallery-item" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=600&q=80" alt="Gallery 6" class="gallery-item" loading="lazy">
+    </div>
+  </section>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="close-lightbox" aria-label="Close">&times;</button>
+    <div class="lightbox-content">
+      <img class="lightbox-img" alt="" />
+    </div>
+  </div>
+
+  <section id="reviews" class="section reviews container">
+    <div class="carousel animate-up">
+      <div class="slides">
+        <div class="slide">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"An absolute triumph of flavor. The lamb was cooked to perfection, and the wine pairing was flawless. A true culinary gem."</p>
+          <div class="customer-info">
+            <h4>Anna K.</h4>
+            <small>Food Critic</small>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"The atmosphere is incredibly cozy yet sophisticated. The truffle pasta is hands down the best I've ever had outside of Italy."</p>
+          <div class="customer-info">
+            <h4>Mark R.</h4>
+            <small>Local Guide</small>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Impeccable service from start to finish. We came for our anniversary and the tasting menu blew us away."</p>
+          <div class="customer-info">
+            <h4>Jasmine L.</h4>
+            <small>Guest</small>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="prev" aria-label="Previous">&larr;</button>
+        <button class="next" aria-label="Next">&rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div class="contact-info animate-up">
+        <h3 class="serif section-title">Visit Us</h3>
+        <p class="text-muted">Join us for an unforgettable evening. Reservations are highly recommended.</p>
+        <div class="info-blocks">
+          <div class="info-item">
+            <h5>Location</h5>
+            <p>123 Culinary Avenue<br>Metropolis, NY 10012</p>
+          </div>
+          <div class="info-item">
+            <h5>Hours</h5>
+            <p>Tue - Sun: 5:00 PM - 11:00 PM<br>Closed Mondays</p>
+          </div>
+          <div class="info-item">
+            <h5>Contact</h5>
+            <p>+1 (555) 123-4567<br>reservations@lapetitetable.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap animate-up delay-1">
+        <form class="contact-form" id="contactForm">
+          <h4 class="serif">Make an Inquiry</h4>
+          <div class="input-group">
+            <input type="text" name="name" id="name" required placeholder=" ">
+            <label for="name">Your Name</label>
+          </div>
+          <div class="input-group">
+            <input type="email" name="email" id="email" required placeholder=" ">
+            <label for="email">Email Address</label>
+          </div>
+          <div class="input-group">
+            <textarea name="message" id="message" rows="4" required placeholder=" "></textarea>
+            <label for="message">Special Requests or Message</label>
+          </div>
+          <button type="submit" class="btn btn-accent w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h2 class="serif">La Petite Table</h2>
+        <p>Elevating seasonal ingredients into unforgettable culinary experiences.</p>
+      </div>
+      <div class="footer-links">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#contact">Reservations</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h5>Connect</h5>
+        <div class="social-icons">
+          <a aria-label="Instagram" href="#">Ig.</a>
+          <a aria-label="Facebook" href="#">Fb.</a>
+          <a aria-label="Twitter" href="#">Tw.</a>
+        </div>
+        <form class="newsletter">
+          <div class="newsletter-input">
+            <input type="email" placeholder="Join our newsletter" required>
+            <button type="submit" aria-label="Subscribe">&rarr;</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="container">
+      <div class="copyright">
+        <p>&copy; <span id="year"></span> La Petite Table. Designed for Excellence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+  <script src="static\api.js"></script>
+</body>
+</html>
