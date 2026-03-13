@@ -1,29 +1,220 @@
-# La Petite Table — Responsive Restaurant Front-End
+#  Restaurant Ordering System
 
-This is a modern, responsive restaurant landing page built with semantic HTML, CSS (Flexbox & CSS Grid), and vanilla JavaScript.
+A modern restaurant web application built with **FastAPI**, **PostgreSQL**, and **Redis** that allows customers to place orders and submit reviews through a dynamic frontend interface.
 
-Features
-- Responsive navigation with sticky header and mobile hamburger menu
-- Hero section with gradient overlay and CTAs
-- About section with image + features
-- Responsive menu cards grid (1 / 2 / 4 columns)
-- Special offers with badges
-- Gallery with lightbox
-- Reviews carousel (autoplay + manual controls)
-- Contact section with map and contact form stub
-- Footer with newsletter field and social links
+---
 
-How to use
-1. Open `index.html` in your browser.
-2. No build step required — it's pure front-end.
+#  Features
 
-Notes
-- Images reference public Unsplash URLs for demo purposes. Replace with optimized local assets for production.
-- Contact form is a stub; connect to your backend endpoint where noted in `scripts.js`.
+###  Order System
 
-Suggested improvements
-- Add form validation and real submission (AJAX/fetch)
-- Replace remote images with compressed local images
-- Add i18n, accessibility audits, and meta tags for SEO
+* Customers can place orders directly from the menu.
+* Each order is linked to a **table number**.
+* Orders are temporarily stored in **Redis** to prevent duplicate processing.
 
-License: MIT (for the template code)
+###  Review System
+
+* Customers can submit reviews using a contact form.
+* Reviews are stored in **PostgreSQL** using **SQLAlchemy ORM**.
+
+###  Modern Frontend
+
+* Responsive restaurant landing page.
+* Dynamic ordering interface using **Vanilla JavaScript**.
+* Interactive UI with animations and gallery.
+
+---
+
+#  Project Structure
+
+```
+restaurant
+│
+├── backend
+│   ├── core
+│   │   └── redis.py
+│   │
+│   ├── Models
+│   │   ├── order_Register.py
+│   │   └── ORM.py
+│   │
+│   └── service
+│       └── order.py
+│
+├── DATABASE
+│   └── db.py
+│
+├── static
+│   ├── index.html
+│   ├── styles.css
+│   ├── scripts.js
+│   └── api.js
+│
+├── main.py
+└── README.md
+```
+
+---
+
+#  Tech Stack
+
+### Backend
+
+* FastAPI
+* SQLAlchemy
+* PostgreSQL
+* Redis
+* Pydantic
+
+### Frontend
+
+* HTML
+* CSS
+* JavaScript
+
+---
+
+#  Database
+
+The project uses **PostgreSQL** to store customer reviews.
+
+Example table:
+
+```
+client_review
+```
+
+Fields:
+
+| Field          | Type     |
+| -------------- | -------- |
+| id             | Integer  |
+| client_name    | String   |
+| client_email   | String   |
+| client_message | Text     |
+| time           | DateTime |
+
+---
+
+#  API Endpoints
+
+## Create Order
+
+```
+POST /order
+```
+
+Example Request:
+
+```json
+{
+  "Order": "Atlantic Salmon",
+  "table_number": 5
+}
+```
+
+Example Response:
+
+```json
+{
+  "status": "accepted",
+  "table": 5
+}
+```
+
+---
+
+## Submit Review
+
+```
+POST /reviews
+```
+
+Example Request:
+
+```json
+{
+  "client_name": "John",
+  "client_email": "john@example.com",
+  "client_message": "Amazing food!"
+}
+```
+
+---
+
+#  Redis Usage
+
+Redis is used to prevent duplicate order processing.
+
+Each order is stored temporarily:
+
+```
+order:{dish_name}
+```
+
+Expiration:
+
+```
+3600 seconds
+```
+
+---
+
+#  Running The Project
+
+###  Install Dependencies
+
+```
+pip install fastapi uvicorn sqlalchemy psycopg2 redis pydantic email-validator
+```
+
+---
+
+###  Run PostgreSQL
+
+Make sure PostgreSQL is running and create the database:
+
+```
+restaurant_db
+```
+
+---
+
+###  Run Redis
+
+```
+redis-server
+```
+
+---
+
+###  Start the Server
+
+```
+uvicorn main:app --reload
+```
+
+---
+
+#  Open the Website
+
+```
+http://127.0.0.1:8000
+```
+
+---
+
+#  Future Improvements
+
+* Authentication system
+* Admin dashboard
+* Order management panel
+* Docker support
+* Deployment to cloud
+
+---
+
+#  Author
+
+Ahmed
+Backend Developer (FastAPI)

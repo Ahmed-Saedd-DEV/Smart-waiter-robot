@@ -1,0 +1,44 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.env
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python build
+build/
+dist/
+*.egg-info/
+
+# PostgreSQL
+*.db
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+
+# Git
+.git/
+
+# Node (لو استخدمت npm للفرونت)
+node_modules/
+
+
+__pycache__/
+*.pyc
+.git/
