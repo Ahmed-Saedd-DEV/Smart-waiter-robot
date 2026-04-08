@@ -6,12 +6,9 @@ from backend.core.redis import redis_client
 
 async def process_order(order_name: str, table_number: int):
 
-    key = f"order:{order_name}"
+    data = f"{order_name}:{table_number}"
 
-    created = await redis_client.set(key, table_number, ex=3600, nx=True)
-
-    if not created:
-        return {"status": "order already processing"}
+    await redis_client.lpush("orders_queue", data)
 
     return {"status": "accepted", "table": table_number}
 
